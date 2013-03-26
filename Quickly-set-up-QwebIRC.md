@@ -17,3 +17,9 @@ cp config.py.example config.py
 nano config.py
 
 Or, for faster roll-out, use the configuration we supply to you, but note that this is very specific to FurryAvalon. In addition, if you are linking to FurryAvalon IRC, you MUST get the configuration from Keiro to allow the Webchat to pass the IP of the user to your server.
+
+Note: For upgrades to the QWebIRC infrastructure, we do:
+
+hg pull
+
+hg up
