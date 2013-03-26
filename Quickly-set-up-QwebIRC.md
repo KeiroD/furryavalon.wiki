@@ -47,3 +47,25 @@ iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 90
 iptables-save
 
 You will then have port 80 traffic transparently redirected to port 9090 on the server itself, so that users do not need to remember how to prepend the port number.
+
+To generate an SSL certificate in SSH, do the following:
+
+openssl genrsa -des3 -out server.key 2048
+
+Follow prompts.
+
+openssl req -new -key server.key -out server.csr
+
+then:
+
+nano server.csr
+
+Copy/pasta the CSR and provide to SSL provider.
+
+Wait for SSL certificate.
+
+Finally, do the following:
+
+./run.py --no-daemon -C /home/user/webchat/ssl/example.crt -k /home/derp/webchat/ssl/example.key
+
+When you've verified that QWebIRC is running with SSL successfully, remove the --no-daemon variable to have it run in the background.
