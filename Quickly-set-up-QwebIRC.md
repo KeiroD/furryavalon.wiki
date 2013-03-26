@@ -37,3 +37,12 @@ Note: For upgrades to the QWebIRC infrastructure, we do:
 hg pull
 
 hg up
+
+To be able to redirect port 80 traffic to port 9090, we do the following:
+
+iptables -t nat -I PREROUTING --src 0/0 --dst iphere -p tcp --dport 80 -j REDIRECT --to-ports 9090
+iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 9090
+
+iptables-save
+
+You will then have port 80 traffic transparently redirected to port 9090 on the server itself, so that users do not need to remember how to prepend the port number.
