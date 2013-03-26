@@ -1,8 +1,22 @@
 This is the install process for setting up QWebIRC immediately, on Ubuntu.
 
+As root:
+
 apt-get install python-simplejson python2.7-dev gcc openjdk-7-jdk python python-twisted python-twisted-bin python-twisted-core python-twisted-runner python-twisted-names python-twisted-mail python-twisted-words python-twisted-web python-zope.interface python-openssl mercurial
 
 Then:
+
+adduser usernamehere
+
+Follow the prompts provided by that command. Never, **_ever_** run QWebIRC as root!
+
+Then:
+
+su usernamehere
+
+cd /home/usernamehere
+
+Finally:
 
 hg clone http://hg.qwebirc.org/qwebirc/ directorynamehere
 
