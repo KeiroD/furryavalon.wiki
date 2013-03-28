@@ -16,6 +16,8 @@ adduser usernamehere
 
 Follow the prompts provided by that command. You can run KiwiIRC as root, and have it change to the user that you just added prior to this step. You'll find this option in config.js
 
+However, for our setup, we use nginx and KiwiIRC. nginx automatically redirects normal http traffic to https traffic. From there, we use iptables PREROUTING to transparently redirect port 443 traffic to port 9091, our SSL port for KiwiIRC.
+
 Then:
 
 su usernamehere
