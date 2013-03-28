@@ -66,6 +66,10 @@ Wait for SSL certificate.
 
 Finally, do the following:
 
+cat ca.crt >> server.crt
+
+Then when that's done, do:
+
 ./run.py --no-daemon -C /home/user/webchat/ssl/example.crt -k /home/derp/webchat/ssl/example.key
 
 When you've verified that QWebIRC is running with SSL successfully, remove the --no-daemon variable to have it run in the background.
