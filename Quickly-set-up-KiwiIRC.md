@@ -1,4 +1,4 @@
-This is the install process for setting up QWebIRC immediately, on Ubuntu.
+This is the install process for setting up KiwiIRC immediately, on Ubuntu.
 
 As root:
 
@@ -86,3 +86,7 @@ Finally:
 ./kiwi -f
 
 When you've verified that KiwiIRC is running with SSL successfully, CTRL + A + D to detach from the running screen session.
+
+Note: To allow users to embed the webchat, you need to set it up as follows for users:
+
+<iframe src="https://webchat.furryavalon.net/kiwi/?nick=ExampleUser|?#FurryAvalon" style="border:0; width:100%; height:450px;"></iframe>
