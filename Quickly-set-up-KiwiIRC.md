@@ -2,7 +2,7 @@ This is the install process for setting up KiwiIRC immediately, on Ubuntu.
 
 As root:
 
-apt-get install python-software-properties python g++ make
+apt-get install python-software-properties python g++ make screen
 
 add-apt-repository ppa:chris-lea/node.js
 
