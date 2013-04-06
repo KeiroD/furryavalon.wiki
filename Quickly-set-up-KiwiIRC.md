@@ -46,13 +46,13 @@ Make sure the client code is built:
 
 Or, for faster roll-out, use the configuration we supply to you, but note that this is very specific to FurryAvalon. In addition, if you are linking to FurryAvalon IRC, you MUST get the configuration from Keiro to allow the Webchat to pass the IP of the user to your server.
 
-Note: For upgrades to the QWebIRC infrastructure, we do:
+Note: For upgrades to the KiwiIRC infrastructure, we do:
 
 git fetch/pull (one or the other, not both! ie, git pull OR git fetch)
 
 git merge
 
-To be able to redirect port 80 traffic to port 9090, we do the following, as root:
+To be able to redirect port 80 traffic to port 9091, we do the following, as root:
 
 iptables -t nat -I PREROUTING --src 0/0 --dst iphere -p tcp --dport 443 -j REDIRECT --to-ports 9090
 
@@ -60,7 +60,7 @@ iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 443 -j REDIRECT --to-port 9
 
 iptables-save
 
-You will then have port 443 traffic transparently redirected to port 9090 on the server itself, so that users do not need to remember how to prepend the port number.
+You will then have port 443 traffic transparently redirected to port 9091 on the server itself, so that users do not need to remember how to prepend the port number.
 
 To generate an SSL certificate in SSH, do the following:
 
