@@ -64,6 +64,10 @@ To generate an SSL certificate in SSH, do the following:
 
 openssl genrsa -des3 -out server.key 2048
 
+Alternatively, if you do not wish to deal with the passphrase issues, though there are ways to remove the passphrase after you initially create the certificate and CSR:
+
+openssl genrsa -out www.key 2048
+
 Follow prompts.
 
 openssl req -new -key server.key -out server.csr
