@@ -54,9 +54,9 @@ git merge
 
 To be able to redirect port 80 traffic to port 9091, we do the following, as root:
 
-iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 443 -j REDIRECT --to-port 9091
+iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 443 -j REDIRECT --to-port 9000
 
-iptables -t nat -I PREROUTING --src 0/0 --dst iphere -p tcp --dport 443 -j REDIRECT --to-ports 9091
+iptables -t nat -I PREROUTING --src 0/0 --dst iphere -p tcp --dport 443 -j REDIRECT --to-ports 9000
 
 iptables-save
 
