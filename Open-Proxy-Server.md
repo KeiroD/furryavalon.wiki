@@ -1,0 +1,1 @@
+http://www.ircworld.org/help/open-proxy
